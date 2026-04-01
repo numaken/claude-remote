@@ -1,0 +1,15 @@
+{
+  "name": "claude-remote",
+  "version": "1.0.0",
+  "description": "Remote interface for Claude Code",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "tunnel": "cloudflared tunnel --url http://localhost:3456"
+  },
+  "dependencies": {
+    "@anthropic-ai/claude-code": "^1",
+    "express": "^4",
+    "dotenv": "^16"
+  }
+}
